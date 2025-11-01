@@ -3,16 +3,262 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Weather App</title>
+  <title>Ferrari - The Prancing Horse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-  <div class="container">
-    <h1> Weather App</h1>
-    <input type="text" id="locationInput" placeholder="Enter city name"/>
-    <button onclick="getWeather()">Get Weather</button>
-    <div id="weatherResult"></div>
-  </div>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">FERRARI</div>
+      <ul class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#models">Models</a></li>
+        <li><a href="#heritage">Heritage</a></li>
+        <li><a href="#performance">Performance</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">FERRARI</h1>
+      <p class="hero-subtitle">The Prancing Horse</p>
+      <p class="hero-tagline">Passion, Performance, Perfection</p>
+      <a href="#models" class="cta-button">Explore Models</a>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- Models Section -->
+  <section id="models" class="models">
+    <div class="container">
+      <h2 class="section-title">Iconic Models</h2>
+      <p class="section-subtitle">Engineering Excellence Meets Italian Design</p>
+      
+      <div class="models-grid">
+        <div class="model-card">
+          <div class="model-image" style="background: linear-gradient(135deg, #DC0000 0%, #8B0000 100%);">
+            <div class="model-placeholder">
+              <div class="car-silhouette">
+                <div class="car-body"></div>
+                <div class="car-window"></div>
+                <div class="car-wheel wheel-front"></div>
+                <div class="car-wheel wheel-rear"></div>
+              </div>
+            </div>
+          </div>
+          <div class="model-info">
+            <h3>SF90 Stradale</h3>
+            <p class="model-type">Plug-in Hybrid</p>
+            <div class="model-specs">
+              <div class="spec">
+                <span class="spec-value">1000</span>
+                <span class="spec-label">HP</span>
+              </div>
+              <div class="spec">
+                <span class="spec-value">2.5s</span>
+                <span class="spec-label">0-100 km/h</span>
+              </div>
+              <div class="spec">
+                <span class="spec-value">340</span>
+                <span class="spec-label">km/h</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="model-card">
+          <div class="model-image" style="background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);">
+            <div class="model-placeholder">
+              <div class="car-silhouette">
+                <div class="car-body"></div>
+                <div class="car-window"></div>
+                <div class="car-wheel wheel-front"></div>
+                <div class="car-wheel wheel-rear"></div>
+              </div>
+            </div>
+          </div>
+          <div class="model-info">
+            <h3>812 Competizione</h3>
+            <p class="model-type">V12 Supercar</p>
+            <div class="model-specs">
+              <div class="spec">
+                <span class="spec-value">830</span>
+                <span class="spec-label">HP</span>
+              </div>
+              <div class="spec">
+                <span class="spec-value">2.85s</span>
+                <span class="spec-label">0-100 km/h</span>
+              </div>
+              <div class="spec">
+                <span class="spec-value">340</span>
+                <span class="spec-label">km/h</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="model-card">
+          <div class="model-image" style="background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);">
+            <div class="model-placeholder">
+              <div class="car-silhouette">
+                <div class="car-body"></div>
+                <div class="car-window"></div>
+                <div class="car-wheel wheel-front"></div>
+                <div class="car-wheel wheel-rear"></div>
+              </div>
+            </div>
+          </div>
+          <div class="model-info">
+            <h3>F8 Tributo</h3>
+            <p class="model-type">V8 Berlinetta</p>
+            <div class="model-specs">
+              <div class="spec">
+                <span class="spec-value">720</span>
+                <span class="spec-label">HP</span>
+              </div>
+              <div class="spec">
+                <span class="spec-value">2.9s</span>
+                <span class="spec-label">0-100 km/h</span>
+              </div>
+              <div class="spec">
+                <span class="spec-value">340</span>
+                <span class="spec-label">km/h</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="model-card">
+          <div class="model-image" style="background: linear-gradient(135deg, #C0C0C0 0%, #808080 100%);">
+            <div class="model-placeholder">
+              <div class="car-silhouette">
+                <div class="car-body"></div>
+                <div class="car-window"></div>
+                <div class="car-wheel wheel-front"></div>
+                <div class="car-wheel wheel-rear"></div>
+              </div>
+            </div>
+          </div>
+          <div class="model-info">
+            <h3>Roma</h3>
+            <p class="model-type">Grand Tourer</p>
+            <div class="model-specs">
+              <div class="spec">
+                <span class="spec-value">620</span>
+                <span class="spec-label">HP</span>
+              </div>
+              <div class="spec">
+                <span class="spec-value">3.4s</span>
+                <span class="spec-label">0-100 km/h</span>
+              </div>
+              <div class="spec">
+                <span class="spec-value">320</span>
+                <span class="spec-label">km/h</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Heritage Section -->
+  <section id="heritage" class="heritage">
+    <div class="heritage-overlay"></div>
+    <div class="container">
+      <h2 class="section-title">Racing Heritage</h2>
+      <p class="section-subtitle">75+ Years of Excellence</p>
+      
+      <div class="heritage-content">
+        <div class="heritage-stats">
+          <div class="stat-item">
+            <h3 class="stat-number">240+</h3>
+            <p class="stat-label">Grand Prix Victories</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="stat-number">16</h3>
+            <p class="stat-label">Constructors' Championships</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="stat-number">15</h3>
+            <p class="stat-label">Drivers' Championships</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="stat-number">1947</h3>
+            <p class="stat-label">Founded by Enzo Ferrari</p>
+          </div>
+        </div>
+        
+        <div class="heritage-text">
+          <p>Since 1947, Ferrari has been synonymous with racing excellence, Italian craftsmanship, and automotive passion. From the streets of Maranello to the circuits of Formula 1, every Ferrari embodies the spirit of competition and the pursuit of perfection.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Performance Section -->
+  <section id="performance" class="performance">
+    <div class="container">
+      <h2 class="section-title">Performance DNA</h2>
+      <p class="section-subtitle">Innovation Driven by Racing</p>
+      
+      <div class="performance-grid">
+        <div class="performance-card">
+          <div class="performance-icon">
+            <div class="icon-engine"></div>
+          </div>
+          <h3>Power</h3>
+          <p>Legendary engines delivering breathtaking performance, from naturally aspirated V12s to cutting-edge hybrid powertrains.</p>
+        </div>
+        
+        <div class="performance-card">
+          <div class="performance-icon">
+            <div class="icon-aero"></div>
+          </div>
+          <h3>Aerodynamics</h3>
+          <p>Wind tunnel-perfected designs that slice through air with minimal resistance while generating maximum downforce.</p>
+        </div>
+        
+        <div class="performance-card">
+          <div class="performance-icon">
+            <div class="icon-tech"></div>
+          </div>
+          <h3>Technology</h3>
+          <p>Formula 1-derived innovations including advanced traction control, electronic differential, and adaptive suspension systems.</p>
+        </div>
+        
+        <div class="performance-card">
+          <div class="performance-icon">
+            <div class="icon-craft"></div>
+          </div>
+          <h3>Craftsmanship</h3>
+          <p>Hand-assembled in Maranello, each Ferrari represents the pinnacle of Italian artistry and engineering precision.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">FERRARI</div>
+        <p class="footer-tagline">The Prancing Horse</p>
+        <p class="footer-copyright">&copy; 2025 Ferrari S.p.A. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
